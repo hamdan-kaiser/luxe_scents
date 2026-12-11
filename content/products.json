@@ -1,0 +1,27 @@
+{
+  "_readme": "Edit this file to change names, notes, prices or colours. The website must read everything from here; nothing product-related is hard-coded. 'notes' are DRAFT descriptions written for layout; Alex will confirm the real scent notes. 'oilColor' picks how the oil looks in the 3D bottle (clear | amber | gold | straw); check against the real oils.",
+  "brand": {
+    "name": "Luxé Scents",
+    "tagline": "Premium fragrance oils",
+    "instagram": "@luxescent",
+    "instagramUrl": "https://instagram.com/luxescent",
+    "ordering": "Showcase only. To order, message us on Instagram.",
+    "currency": "GBP",
+    "packaging": "Every bottle comes in a black velvet drawstring pouch."
+  },
+  "products": [
+    { "id": "golden-symphony", "name": "Golden Symphony", "notes": ["Bright citrus", "Fresh", "Airy"],          "price": 8, "oilColor": "gold"  },
+    { "id": "ombre-noir",      "name": "Ombré Noir",      "notes": ["Oud", "Leather", "Deep amber"],           "price": 8, "oilColor": "amber" },
+    { "id": "velvet-lovers",   "name": "Velvet Lovers",   "notes": ["Woods", "Smoky", "Romantic"],             "price": 8, "oilColor": "amber" },
+    { "id": "blue-horizon",    "name": "Blue Horizon",    "notes": ["Grapefruit", "Ginger", "Ambergris"],      "price": 8, "oilColor": "clear" },
+    { "id": "silk-rose",       "name": "Silk Rose",       "notes": ["Rose", "Saffron", "Oud"],                 "price": 8, "oilColor": "straw" },
+    { "id": "musk-ritual",     "name": "Musk Ritual",     "notes": ["Clean white musk", "Soft", "Warm"],       "price": 8, "oilColor": "straw" }
+  ],
+  "oilColors": {
+    "_how": "Values for three.js MeshPhysicalMaterial on the 'Oil' mesh: attenuationColor [r,g,b] 0-1, attenuationDistance in metres (smaller = deeper colour).",
+    "clear": { "attenuation": [0.97, 0.97, 0.95], "distance": 1.0,   "swatch": "#e9eef0" },
+    "amber": { "attenuation": [0.95, 0.42, 0.06], "distance": 0.022, "swatch": "#c86a12" },
+    "gold":  { "attenuation": [1.00, 0.72, 0.18], "distance": 0.03,  "swatch": "#e0a62a" },
+    "straw": { "attenuation": [1.00, 0.88, 0.50], "distance": 0.05,  "swatch": "#ecd27a" }
+  }
+}

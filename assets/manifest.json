@@ -1,0 +1,17 @@
+{
+  "note": "Images generated for Luxé Scents. Run `node scripts/download-assets.mjs` once to save them into assets/images/. Links are hosted by Higgsfield; download them now so the site never depends on them.",
+  "images": [
+    { "file": "story-01-bloom.png",        "role": "Act 1 background: roses and jasmine opening at dawn (dark negative space on the right)", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3N3wuN0C7enoc1xYtnaHuvw0WB2/hf_20261210_212341_5e268ed8-49a7-4014-9109-431559bf3fe1.png" },
+    { "file": "story-02-harvest.png",      "role": "Act 2 background: hands gathering petals into a copper bowl (dark space on the right)", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3N3wuN0C7enoc1xYtnaHuvw0WB2/hf_20261210_212336_f066ef78-9f82-471a-ac90-3b781f0ce327.png" },
+    { "file": "story-03-distillation.png", "role": "Act 3 background: copper alembic still with steam (dark space on the left)", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3N3wuN0C7enoc1xYtnaHuvw0WB2/hf_20261210_212342_e8feb377-ad61-4edf-9003-d3c07432267b.png" },
+    { "file": "story-04-essence-drop.png", "role": "Act 4 background: single golden drop hitting oil (dark space on the left)", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3N3wuN0C7enoc1xYtnaHuvw0WB2/hf_20261210_212342_ee7d97d1-c16d-45ea-b53f-e58ecbf6cb3f.png" },
+    { "file": "story-05-oil-swirl.png",    "role": "Act 5 background: swirling amber/gold oil, bridges into the bottle", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3N3wuN0C7enoc1xYtnaHuvw0WB2/hf_20261210_212343_a19e0641-c912-4c2a-94b8-f8c45be6792f.png" },
+    { "file": "bottle-cutout.png",         "role": "Transparent PNG of the real bottle: fallback/poster for the 3D bottle and for mobile/reduced-motion", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3N3wuN0C7enoc1xYtnaHuvw0WB2/hf_20261210_212336_7f4b739c-3866-49a0-a027-e0208a03b6e5.png" },
+    { "file": "product-hero-lineup.png",   "role": "Four bottles, low three-quarter hero angle on black marble", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3N3wuN0C7enoc1xYtnaHuvw0WB2/hf_20261210_205227_d7d36bf1-07d7-4d27-806a-36d381e5ea2a.png" },
+    { "file": "product-flatlay.png",       "role": "Top-down flat lay with velvet pouches and petals", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3N3wuN0C7enoc1xYtnaHuvw0WB2/hf_20261210_205226_71666b15-7117-4535-9fd6-1e0ba93d3ba2.png" },
+    { "file": "product-bottle-pouch.png",  "role": "Single bottle with its velvet pouch, 45 degrees (best photo; use in the 'In your hands' section)", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3N3wuN0C7enoc1xYtnaHuvw0WB2/hf_20261210_205229_01c6f5a3-44c2-49f1-8553-f240fecb8aee.png" },
+    { "file": "product-label-macro.png",   "role": "Macro of the gold-foil label on amber oil", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3N3wuN0C7enoc1xYtnaHuvw0WB2/hf_20261210_205228_564d6f8e-15a3-4a22-a107-946f663df078.png" },
+    { "file": "product-nozzle-drop.png",   "role": "Macro of an oil drop on the nozzle tip", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3N3wuN0C7enoc1xYtnaHuvw0WB2/hf_20261210_205228_2161a9b0-8e54-4a77-a027-07967ac64093.png" },
+    { "file": "product-row-marble.png",    "role": "Four bottles in a row on black marble with gold backlight", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3N3wuN0C7enoc1xYtnaHuvw0WB2/hf_20261210_205227_3acf9e2d-66bd-49bc-87a1-d0496fd21c92.png" }
+  ]
+}
